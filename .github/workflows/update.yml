@@ -15,27 +15,11 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    env:
-      GIST_TOKEN: ${{ secrets.GIST_TOKEN }}
     steps:
       - uses: actions/checkout@v4
 
       - name: Generate manifests
         run: python3 scripts/generate.py
-
-      - name: Check for changes
-        id: diff
-        run: |
-          git add -A
-          if git diff --cached --quiet && [ -f gist_id.txt ] && [ "$GITHUB_EVENT_NAME" = schedule ]; then
-            echo "publish=false" >> "$GITHUB_OUTPUT"
-          else
-            echo "publish=true" >> "$GITHUB_OUTPUT"
-          fi
-
-      - name: Publish to secret gist
-        if: env.GIST_TOKEN != '' && steps.diff.outputs.publish == 'true'
-        run: python3 scripts/publish_gist.py
 
       - name: Commit
         run: |

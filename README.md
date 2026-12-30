@@ -1,17 +1,18 @@
 # NMS kernel update manifests
 
+Unofficial: not made or endorsed by the kernel's developer.
+
 JSON update manifests for the [Bouteillepleine OnePlus kernels](https://github.com/Bouteillepleine/OnePlus-KsuNext_NMS/releases), one per device and kernel version. They use the FKM format, which [Kernel Flasher](https://github.com/fatalcoder524/KernelFlasher) also reads.
 
 ## Setup
 
-The apps can't log in to GitHub, so they can't read files in this private repo. The workflow copies the manifests to a secret gist: unlisted, but readable by anyone who has the link.
+Paste the manifest's raw URL into FKM or Kernel Flasher (Updates → Add):
 
-1. Create a [classic token](https://github.com/settings/tokens/new?scopes=gist&description=kernel-manifests) with only the `gist` scope.
-2. Add it here under Settings → Secrets and variables → Actions as `GIST_TOKEN`.
-3. Run **Actions → Update manifests → Run workflow**.
-4. Open `URLS.md`, which that run creates, and paste your URL into the app.
+```
+https://raw.githubusercontent.com/eddie-LA/op-nms-kernel-manifests/main/manifests/<name>.json
+```
 
-The URLs stay the same across releases.
+All names are in [`manifests/`](manifests). The URLs stay the same across releases.
 
 ## Which file
 
