@@ -1,0 +1,13 @@
+{
+  "kernel": {
+    "name": "NMS OP-SNAPDRAGON 6.12.92",
+    "version": "nm1.36.19-r1 (KSUN 33780)",
+    "link": "https://github.com/Bouteillepleine/OnePlus-KsuNext_NMS/releases/download/nm1.36.19-r1/AK3_OP-SNAPDRAGON_android16-6.12.92_KSUN_33780_NMS_1.36.19.zip",
+    "changelog_url": "https://raw.githubusercontent.com/Bouteillepleine/OnePlus-KsuNext_NMS/nm1.36.19-r1/.github/release-changelog.md",
+    "date": "2026-12-30",
+    "sha1": "0ace62b281564fce172b14f71110b503748114d1"
+  },
+  "support": {
+    "link": "https://github.com/Bouteillepleine/OnePlus-KsuNext_NMS/issues"
+  }
+}

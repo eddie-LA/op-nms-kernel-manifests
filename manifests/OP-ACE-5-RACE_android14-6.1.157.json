@@ -1,0 +1,13 @@
+{
+  "kernel": {
+    "name": "NMS OP-ACE-5-RACE 6.1.157",
+    "version": "nm1.36.19-r1 (KSUN 33780)",
+    "link": "https://github.com/Bouteillepleine/OnePlus-KsuNext_NMS/releases/download/nm1.36.19-r1/AK3_OP-ACE-5-RACE_android14-6.1.157_KSUN_33780_NMS_1.36.19.zip",
+    "changelog_url": "https://raw.githubusercontent.com/Bouteillepleine/OnePlus-KsuNext_NMS/nm1.36.19-r1/.github/release-changelog.md",
+    "date": "2026-12-30",
+    "sha1": "fad60ae77c5b27da37c0d940e5d82703f5734eac"
+  },
+  "support": {
+    "link": "https://github.com/Bouteillepleine/OnePlus-KsuNext_NMS/issues"
+  }
+}

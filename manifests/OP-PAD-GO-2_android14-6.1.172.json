@@ -1,0 +1,13 @@
+{
+  "kernel": {
+    "name": "NMS OP-PAD-GO-2 6.1.172",
+    "version": "nm1.36.19-r1 (KSUN 33780)",
+    "link": "https://github.com/Bouteillepleine/OnePlus-KsuNext_NMS/releases/download/nm1.36.19-r1/AK3_OP-PAD-GO-2_android14-6.1.172_KSUN_33780_NMS_1.36.19.zip",
+    "changelog_url": "https://raw.githubusercontent.com/Bouteillepleine/OnePlus-KsuNext_NMS/nm1.36.19-r1/.github/release-changelog.md",
+    "date": "2026-12-30",
+    "sha1": "cc96c619f16eb049b3bc5fac02998f6a00e01566"
+  },
+  "support": {
+    "link": "https://github.com/Bouteillepleine/OnePlus-KsuNext_NMS/issues"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "kernel": {
+    "name": "NMS OP-PAD-LITE 6.12.58",
+    "version": "nm1.36.19-r1 (KSUN 33780)",
+    "link": "https://github.com/Bouteillepleine/OnePlus-KsuNext_NMS/releases/download/nm1.36.19-r1/AK3_OP-PAD-LITE_android16-6.12.58_KSUN_33780_NMS_1.36.19.zip",
+    "changelog_url": "https://raw.githubusercontent.com/Bouteillepleine/OnePlus-KsuNext_NMS/nm1.36.19-r1/.github/release-changelog.md",
+    "date": "2026-12-30",
+    "sha1": "cbb4a1082d9e1d726845279f6404042ee21e213d"
+  },
+  "support": {
+    "link": "https://github.com/Bouteillepleine/OnePlus-KsuNext_NMS/issues"
+  }
+}

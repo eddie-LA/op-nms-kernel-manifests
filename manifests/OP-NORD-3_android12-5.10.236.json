@@ -1,0 +1,13 @@
+{
+  "kernel": {
+    "name": "NMS OP-NORD-3 5.10.236",
+    "version": "nm1.36.19-r1 (KSUN 33780)",
+    "link": "https://github.com/Bouteillepleine/OnePlus-KsuNext_NMS/releases/download/nm1.36.19-r1/AK3_OP-NORD-3_android12-5.10.236_KSUN_33780_NMS_1.36.19.zip",
+    "changelog_url": "https://raw.githubusercontent.com/Bouteillepleine/OnePlus-KsuNext_NMS/nm1.36.19-r1/.github/release-changelog.md",
+    "date": "2026-12-30",
+    "sha1": "d806903ae9723edd565ed1ebe0cb334a006aa6d9"
+  },
+  "support": {
+    "link": "https://github.com/Bouteillepleine/OnePlus-KsuNext_NMS/issues"
+  }
+}
