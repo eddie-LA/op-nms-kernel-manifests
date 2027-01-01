@@ -1,0 +1,13 @@
+{
+  "kernel": {
+    "name": "OPlus-6.12-GEN6 SUKISU",
+    "version": "nm1.36.19-all-r1 (SUKISU 35207)",
+    "link": "https://github.com/Bouteillepleine/OPlus-Kernels_SUSFS_NMS/releases/download/nm1.36.19-all-r1/AK3_OPlus-6.12-GEN6_SUKISU_35207.zip",
+    "changelog_url": "https://raw.githubusercontent.com/eddie-LA/op-nms-kernel-manifests/main/changelogs/OPlus-Kernels_SUSFS_NMS.md",
+    "date": "2026-12-31",
+    "sha1": "fc2b11d4b38443bae82516bdc032d46a0261ab7a"
+  },
+  "support": {
+    "link": "https://github.com/Bouteillepleine/OPlus-Kernels_SUSFS_NMS/issues"
+  }
+}

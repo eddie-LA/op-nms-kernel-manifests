@@ -1,0 +1,13 @@
+{
+  "kernel": {
+    "name": "OPlus-6.18 KSUN",
+    "version": "nm1.36.19-all-r1 (KSUN 33808)",
+    "link": "https://github.com/Bouteillepleine/OPlus-Kernels_SUSFS_NMS/releases/download/nm1.36.19-all-r1/AK3_OPlus-6.18_KSUN_33808.zip",
+    "changelog_url": "https://raw.githubusercontent.com/eddie-LA/op-nms-kernel-manifests/main/changelogs/OPlus-Kernels_SUSFS_NMS.md",
+    "date": "2026-12-31",
+    "sha1": "2089e08e97941cf8ff948485c862a7c881d03afb"
+  },
+  "support": {
+    "link": "https://github.com/Bouteillepleine/OPlus-Kernels_SUSFS_NMS/issues"
+  }
+}

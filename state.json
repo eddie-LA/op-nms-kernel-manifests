@@ -616,5 +616,275 @@
     "tag": "nm1.36.19-r1",
     "sha256": "796098858e64df36cf096558093779644333aec0af8719f00c9047671be146ec",
     "sha1": "9e490e976422aca79c7498dd679ce988f763ec18"
+  },
+  "OPlus-5.10_BAKASU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "82410a3b4ab03c6b91379283a1c094c8a08379ae6e85a27a90b37a86240ff201",
+    "sha1": "3d79e6906cfd18cb8cb2e7fa4afc48f09496e393"
+  },
+  "OPlus-5.10_FINASU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "bf06d77f8acc1c486733ab919bf4956c7e3b08cf4a13910d74da21354a22ae33",
+    "sha1": "9523699311248b4243380895084cce70e920d333"
+  },
+  "OPlus-5.10_KSU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "ae45ccd88e9d75fbebc72b3a6ed3416c7b3ce4c1f189c33abcd697010daca380",
+    "sha1": "3e3774ad28c92d1082510c486b5c87059732125d"
+  },
+  "OPlus-5.10_KSUN": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "fa9044cf8bba9383bd5d843f4435965d8b0082106d09e8d918890afcb95d5b27",
+    "sha1": "45b3732cf61ba5d105da1d3f8d1814b3b15b3f19"
+  },
+  "OPlus-5.10_SUKISU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "73413bd983f196727b1b3523d42223fcde1b7cc72a1053cddfeb094615c92029",
+    "sha1": "bae791e45379717c06f0cc30f74d669351141fc2"
+  },
+  "OPlus-5.15_BAKASU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "7f7cec7ffd73e8ac2858f6409ac18417a5348ab3f53042f444e353c82ea86b5a",
+    "sha1": "191033b08d59d56bf7686e52ab7b87f32c510ac9"
+  },
+  "OPlus-5.15_FINASU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "a26acdef5699071c3c8604803d2182b6c4617d03b0e6342ab03c7aae7405fa22",
+    "sha1": "f6f84f9b11adda206d00f8508c1360a021785385"
+  },
+  "OPlus-5.15_KSU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "33fd49e59c0ef2cd3909b8cbfb303926a4bfece738e5d099a190f73bc8f19318",
+    "sha1": "d0e1e426b8554dba7dd3065a0b8afca0aa4f857d"
+  },
+  "OPlus-5.15_KSUN": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "69b48202e32f7f29e5758ee87c8e32bd131908ac626212aae20565d923dd9466",
+    "sha1": "ee7b514d53d55629b8a76c8151f31f6415a1b2e3"
+  },
+  "OPlus-5.15_SUKISU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "3ad58641d02d5f752cde163ca2afc6184da5f8bf1e5e10842a2c5a8c35852c9e",
+    "sha1": "284ef8c59c207cb37ad89ef30524eeec521c4bcc"
+  },
+  "OPlus-6.1-MTK_BAKASU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "a925a7dde7fa6e75cb678e0974021947fcdc98edf220cf0ff1f3727a0b2f1adb",
+    "sha1": "8719edf81a2e4af80d42e4bafd38c6747f138652"
+  },
+  "OPlus-6.1-MTK_FINASU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "409dd2cf5faae1ce85b6c7c952fc8ed0f4e51011c1ecf31bf43acbbc7ae32527",
+    "sha1": "c53ca66aba03312bbfc67fc5dbe07b69203ae84e"
+  },
+  "OPlus-6.1-MTK_KSU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "1d4774c90d0bd4243d8507c127042f6e600a3b23a2e3bdd91fee4f9be844d894",
+    "sha1": "4ca532c6d70726874a5d41024ea104eabde56824"
+  },
+  "OPlus-6.1-MTK_KSUN": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "1803c544bcab592be37419844aa8ce264ade57906d662e73d586ad2ea7d471b8",
+    "sha1": "19512a02a560e4a9602545b6e7aef0e271682d21"
+  },
+  "OPlus-6.1-MTK_SUKISU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "3dfff3240bc49846bbae75dcee45dcfe6e16b70c39a9c0c368aae6fa44cd73f3",
+    "sha1": "b9ba6b57a1eefc7c894da582271ffeb228c0e08d"
+  },
+  "OPlus-6.12-GEN5_BAKASU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "9bc571c24888f519860ca5aba7168d4937ce231a2ea2b26bca0024011dfc3ac6",
+    "sha1": "1b81d6c04683a1f889b0ec36be98e73fa74bac13"
+  },
+  "OPlus-6.12-GEN5_FINASU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "2d233d8af2d2cf484bd2014a3fdecfeccf05c042d8f4b51be7668d77e2863dfa",
+    "sha1": "855c8fb7e5059cc22555fae8e83ac7b00711e1f3"
+  },
+  "OPlus-6.12-GEN5_KSU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "8cb25626609b373bd9247bf2f7c7bc7a663328b78a3554c120b10c09a66edadc",
+    "sha1": "c8c6157b3a9d9c4ab7844ccb075e6f291a46ebf5"
+  },
+  "OPlus-6.12-GEN5_KSUN": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "1a63f67284c1b55d203184928560be48643574a7e445489720871afc2fc2b567",
+    "sha1": "3cc17d9c6345b98aa081a7aa3f66f76153e4b7dd"
+  },
+  "OPlus-6.12-GEN5_SUKISU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "2b80181eee1b25851176852a2cbcb58196398f86b9648ec4111c0de87b2cb0e8",
+    "sha1": "9179cddc9b70ab0d8617a904b870437f637d9873"
+  },
+  "OPlus-6.12-GEN6_BAKASU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "613b7626874c3a70fe571ad3b9785ee91ef3740615635100e478931997b8d111",
+    "sha1": "bbd1cd54eccc57ff7ea10520b72bc4838f7f7a0c"
+  },
+  "OPlus-6.12-GEN6_FINASU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "d90354479c7dc0ea81c48c4acd4065ac6d8f0506c616b6b2909a96aa5f9ec645",
+    "sha1": "f11ae45fd02dbe88bf15dea4f0d37a41985ec2fe"
+  },
+  "OPlus-6.12-GEN6_KSU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "962834df33c522fbf17c8bd0d8bd7119603f6ef83e4d17bc8fb8c6e761e60082",
+    "sha1": "aaefa36a963d763fcc5c55acfe40d514e4849946"
+  },
+  "OPlus-6.12-GEN6_KSUN": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "a9eff513004a6a31d3b2b3174b551b5eae551754cfa6695a703702c619c2bddf",
+    "sha1": "cf93ad91474be5f0670daffce49799ec5a8cc17c"
+  },
+  "OPlus-6.12-GEN6_SUKISU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "0a3edb64dbca7365ed34d10a8c7efe8f432ba8c64461672eaba2d713d321bfbf",
+    "sha1": "fc2b11d4b38443bae82516bdc032d46a0261ab7a"
+  },
+  "OPlus-6.18-SUSFS_BAKASU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "a143839e9d046850fad01220b5facedf66189d0cc6945499ea825c9020814d3a",
+    "sha1": "96f7a9abf3bc3b9cb0022eb3fb9a3792a01ebdc7"
+  },
+  "OPlus-6.18-SUSFS_FINASU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "55e60f7a07b4b85232ff605d6b924241a16545b6f0a374486f727d8cd0577e97",
+    "sha1": "7a422bddd525141f7e1bbb9daae5ed55cafc2996"
+  },
+  "OPlus-6.18-SUSFS_KSU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "696cc020c21ea5322ecaaff17079bf836d8f7f0e234218ca9adbb9343de0f778",
+    "sha1": "f7dc7700aab95df79d175b33b322d076831c2c6a"
+  },
+  "OPlus-6.18-SUSFS_KSUN": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "d188776ac0c9c71feb2a11650e7bd3533332edefad233f7e0ec49e441474cd5b",
+    "sha1": "dfa910a5097d622293fc0bb2e9b0afd591a90207"
+  },
+  "OPlus-6.18-SUSFS_SUKISU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "1cdb89d9339b8f16c3fe995a2b37f8a3ed87da0648cefd2bf54a0dc27f125108",
+    "sha1": "dce5575a9cdd9e631ef066a7c2f95803839a6fc3"
+  },
+  "OPlus-6.18_BAKASU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "fcc2cb45972999372ed84f49e56459288dc2c3c410fd99ecacf4a5523be261e2",
+    "sha1": "cd7dac995752f63b3ab110ed805f735d10fbde03"
+  },
+  "OPlus-6.18_FINASU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "b87fcb9e8a1f3e6bc24d01b45c31cee9175aab6d32288822ccfddf7530d76c35",
+    "sha1": "cd3b436e0bb65ebd7865fb50d836cfd9241eb0bc"
+  },
+  "OPlus-6.18_KSU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "efb293d41136b8156ac1895eb68dfb1435872cbe3e751591c7ab88bc8a0c3770",
+    "sha1": "44da0ab67c0dca2581bd0e920937ab1f983ac904"
+  },
+  "OPlus-6.18_KSUN": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "c5a241783b6788368c0c24346d014704d660e002c0f3baa81495fed8a777bd08",
+    "sha1": "2089e08e97941cf8ff948485c862a7c881d03afb"
+  },
+  "OPlus-6.18_SUKISU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "e2ad6c4111a646b274dbfeecbf2ad795a39de1c9656e361a614bb268f73e3f35",
+    "sha1": "a8bd9a09ea78a27ad72321f713df028cab7a89e4"
+  },
+  "OPlus-6.1_BAKASU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "10c4d92494b937426f308ad29c70d6c37edfd0e1aebf132b52e5597956218e2b",
+    "sha1": "d113ffe6e537d5bccbce2c9334eb0e81f5ed4950"
+  },
+  "OPlus-6.1_FINASU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "28b0805b02d71c57132006ab6e185626f5ec9802e4d5e09262d193cf32f43c6c",
+    "sha1": "5ec0bacda4e2c362c3e440f8dd231ba042e19f31"
+  },
+  "OPlus-6.1_KSU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "5a81200eb5f0a89469adb628349f995a6020e1b3f677de3a342fb60b9672e3d8",
+    "sha1": "1d78d92d3a4a97ca5ff9eb2c0295fb797379dc0c"
+  },
+  "OPlus-6.1_KSUN": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "d7b5aa6cba4c9fe0b8d2d90a77b1ea8fa34fdca6d3d5b6ca7d8d6712ef720671",
+    "sha1": "1b68337cab4dcc216e0db0fbed6f943f2bd2a605"
+  },
+  "OPlus-6.1_SUKISU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "09543f001d066059dda9af0991cb731eaaca573ef50cc85cf78fc6acce2cbfbd",
+    "sha1": "79135474d3fd96cb51b732df1e778e42ace64ee8"
+  },
+  "OPlus-6.6_BAKASU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "aa78deb5a3e79606f47a50ba63df8f20579262a420bada1b2eb52f0f6e88032a",
+    "sha1": "883a32c7a1967b38189b838d4de0cd784400bac9"
+  },
+  "OPlus-6.6_FINASU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "493b3d0ba97de2cfc2fae3f0c08ac2d38d2580e91c0afd8891c89cff0a6634b9",
+    "sha1": "8d8e83e26dacab8c183fb9772dcd825be975d3a4"
+  },
+  "OPlus-6.6_KSU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "69c6bad07c539efa7b44c3e3a591960121df15a073956b4450eade3c987074cb",
+    "sha1": "c9c0c214f8ce4fc732484e28b40741acb27404a5"
+  },
+  "OPlus-6.6_KSUN": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "875e5dc03fa7abc06adfaeac7891732fd991895349adbec96d460023a479f2b9",
+    "sha1": "f3df37c5a183cbd34fb280d87337a601689aafd6"
+  },
+  "OPlus-6.6_SUKISU": {
+    "repo": "OPlus-Kernels_SUSFS_NMS",
+    "tag": "nm1.36.19-all-r1",
+    "sha256": "92b34ae47810b9ef8919673a582414f8c3fc26e7d800c9d6eefe32a88a0a6e87",
+    "sha1": "41ee2bfef49045772a139bfbe862628c342da324"
   }
 }
