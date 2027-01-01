@@ -1,515 +1,618 @@
 {
   "OP-ACE-2-PRO_android13-5.15.180": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "8733deee8031922adda76a012f393cf9ad3657c123c69d2efc46c373cf604138",
     "sha1": "475300e150b865faf37b2aafca4b7e9a7e34bca5"
   },
   "OP-ACE-2V_android12-5.10.236": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "26fafcf6f5060df09d6d85b0d5b95ef6c390809186c76883612d3964f735f147",
     "sha1": "d849dd382d74f99e97814905d76da5abac1ed7e3"
   },
   "OP-ACE-2_android12-5.10.236": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "1b0673004801e671a5ad94d74b89b0d6efeeb992192e2502672f00c3973da8ce",
     "sha1": "dfa564a637b6a40b37c60527c776bea6f3e4eea8"
   },
   "OP-ACE-3-PRO_android14-6.1.118": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "b21934e626d65fe33a46f3e8ec44e90abf92be76b9eed93a4a31f4587b8bbd04",
     "sha1": "15b63ce1e4b07a4c090cc0fa5b9f9c5b84c36caf"
   },
   "OP-ACE-3-PRO_android14-6.1.141": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "ac3a8b6a9439ff5cbaaa2bc3dd801dcb83b443b96ffd64269227c826dfb6c23e",
     "sha1": "fd87e2bac0acce739ce003ed446fa10725fd258c"
   },
   "OP-ACE-3-PRO_android14-6.1.157": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "eaefbba173eb870c5feede3ab95b6ae5a3221e9db0302785a0a57609aecc4eaf",
     "sha1": "0186f1ffcd391e96d1e7b5717cdf84a64c4fa78b"
   },
   "OP-ACE-3V_android14-6.1.118": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "c6070ffbdbf6e0e1545320d71790231703d78880d42157b05846b82644436f03",
     "sha1": "b3e811913cefd33ced6652670f19ea9e792d356a"
   },
   "OP-ACE-3V_android14-6.1.141": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "4967ba61ed06e5c4a176ca2fe0179b5e8a883ec94013f85f1d291a5132f73b46",
     "sha1": "1e9723f9ed54683c2cf9689eeae983a910474247"
   },
   "OP-ACE-3V_android14-6.1.157": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "f218d1c0190389152c6f664e1414df3517a1dd9fb8921c480dcba62260d716bb",
     "sha1": "04f2351802dea287db8f1a185b9f4cc0e8c12d59"
   },
   "OP-ACE-3_android13-5.15.167": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "3518b2f4616be75e047367c09f975ae91febc5b6aa034adb87da3ecfd19c74de",
     "sha1": "48fc6bbb06184d16ca09a5e94cfe393e2c28e447"
   },
   "OP-ACE-3_android13-5.15.180": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "1e882e85d4b9dd71ce82c3d62cc85a61f5e98889615e29d644926148e2c24309",
     "sha1": "33e34b87a07265e7ad736aa9fb693b6521ef38dd"
   },
   "OP-ACE-3_android13-5.15.197": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "47f7ce5024951004718e6d3d227ef843ca1ae19a67dc8fd1af781be69e7ea7c1",
     "sha1": "ac59167deca0c95cb41afa953398a38491a8515b"
   },
   "OP-ACE-5-PRO_android15-6.6.118": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "ecc18b9bc98383d77d1bbe36f5dbfdd8bd6ea153e203435dd4c9bc938126b11e",
     "sha1": "a88f0f435d8a223d6e371f933efdd46791538bec"
   },
   "OP-ACE-5-PRO_android15-6.6.89": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "1616e8a55bd352c401aa2cc55faa521d694d129efcda62a8dd9f472403fd71b7",
     "sha1": "76fe6b217fb19e8def5ca7366ba8a03c0106b6ee"
   },
   "OP-ACE-5-RACE_android14-6.1.134": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "2e9a4d88cb973e1a329aa6c1b25e4d16918df3eb5354b9977e44a1de21a5c626",
     "sha1": "b9d7efdbaa9731e5f788f6f84d95672ec0b5288c"
   },
   "OP-ACE-5-RACE_android14-6.1.157": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "3cee754af3c69c3f6c007a428c1a2a93cb561ef0096aab46af2b8f1591865714",
     "sha1": "fad60ae77c5b27da37c0d940e5d82703f5734eac"
   },
   "OP-ACE-5-RACE_android14-6.1.172": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "125dd6bdfaca40a96340865550bafc07b775eb851867c345bf981366b789f187",
     "sha1": "7ae65f1f91a626b7e23cc6c3fc785dc1c1c028a7"
   },
   "OP-ACE-5-ULTRA_android15-6.6.118": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "d5a01f7c76bd801387028059fbe87cc0252e3a67a817bb9bb40670dce4368f5c",
     "sha1": "f493c646f9fce8ea0bd16cfdcacf144565755509"
   },
   "OP-ACE-5-ULTRA_android15-6.6.89": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "1b2754e1910485f8b62223cd8b033f2b01a4dffdb9652a6dff65956230a01424",
     "sha1": "0ecd3845e65a3a6c9da02d1657e41b88a7f0d4cb"
   },
   "OP-ACE-5_android14-6.1.118": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "f515f2f5a5cc56d9e2f68dab1b1e3ab92a6436de9e1101610c4ff2ea268d8ced",
     "sha1": "7db16a5b1d16e7e5cb1d443531bd0d340c678167"
   },
   "OP-ACE-5_android14-6.1.141": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "d60df25d7c7ee933f803c84a01067059fdaaa9e7c502e6718fb9fd5f6af61405",
     "sha1": "2b526d251e0264b8dbb071d2295e319f3d21fbd4"
   },
   "OP-ACE-5_android14-6.1.157": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "784227c6e833187c58356cfe32e14e8c136ff7b5942ec165b823398a6cbcc46c",
     "sha1": "4b413bd67602e6107eb5c29c1f63916deba18059"
   },
   "OP-ACE-6-ULTRA_android16-6.12.58": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "2d915d48261d6cd1c5d3127ce6ef549bd79961910d13eedff50eef0794cbbf6a",
     "sha1": "80bbab90c4b3e8200882e42561e4d2b068e5d396"
   },
   "OP-ACE-6-ULTRA_android16-6.12.69": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "cfc3ec83f7ceac8855ec30a3c2c1b0a3cbdf68766657cd951403d96b4a4c75d7",
     "sha1": "3932f08e8e633403d3e4222fda912cee07ffb231"
   },
   "OP-ACE-6T_android16-6.12.38": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "41cca08a4f13bff0961fa0ecccbf367df8e4413de32aadd08e41c0f18a0b8d0d",
     "sha1": "03cf117635ca4051af06e4d74abee2ffb03d966b"
   },
   "OP-ACE-6_android15-6.6.118": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "4740f46aaad53ed0a2b82149936fbdfdb3681abf21b44c7dc14532a101cf2446",
     "sha1": "3dd7ff425945539540771412143c2be03993e6e0"
   },
   "OP-ACE-6_android15-6.6.89": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "f3a8c5d92830369db92edf3798732c344ed2a85c9caef8485b421cf0434d3392",
     "sha1": "1bb67b308e539847f278a13926d7507a5f969636"
   },
   "OP-NORD-3_android12-5.10.236": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "13081c6ecaa16e523687a3c28a407eebccd092db5b5d4a22031e7ac8bef9ed8f",
     "sha1": "d806903ae9723edd565ed1ebe0cb334a006aa6d9"
   },
   "OP-NORD-4-CE_android13-5.15.180": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "43441ddf13f4f175535567877e9ec41fd5146aab5a0899ed4d0bc9f6b717ab1f",
     "sha1": "3f1d7053c24878cd990fb433855dbc54115f410c"
   },
   "OP-NORD-4-CE_android13-5.15.197": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "7862f61267b092428ab7636e2885f6ae8bfacc20d0706f7d7a6eda6dadda6f24",
     "sha1": "91eefad528861c4a3efb7e59c5675077c9ddf1e5"
   },
   "OP-NORD-4_android14-6.1.118": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "f15a0d783eed6b483e79103389247ea63781bdd254da63eacda8f2aa7d5c5c3b",
     "sha1": "2fd25c1406b410175a4b009999d2dfc1e0b0ef40"
   },
   "OP-NORD-4_android14-6.1.157": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "ce7a720a14764d0141a49f88b2542243070408b7f38d317757a7c97cac4d7d72",
     "sha1": "540071f76214be823ca9a9798cea0259a2bf9cd2"
   },
   "OP-NORD-5_android14-6.1.118": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "194460d093774f8de37d9570a286b6efe6e21717ad8cd63e044153f91f4f7369",
     "sha1": "1e343cc6adebaeb997bb9a00b6d6fe7181081ef5"
   },
   "OP-NORD-5_android14-6.1.141": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "dd18cb860bc60909acdea5687fca4a54faa545ee72439dd644264b4f1330ba37",
     "sha1": "539421dfb240941776012ece9ccc62bf03f975c6"
   },
   "OP-NORD-5_android14-6.1.157": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "1b1379ad41e05d9ffaf6b2e9cd1b7a47d0360c335c168da2c72521108df0ff41",
     "sha1": "fb75321e02c3895e33908c03aea27dc6e8bdf65c"
   },
   "OP-NORD-6_android15-6.6.118": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "cd60f2b5d52e8238f002ca028138cac70669774c2e8098c7eb2e87c7e15bf0f9",
     "sha1": "24e56d51f68d16083f44d1a67f0111aee586a268"
   },
   "OP-NORD-6_android15-6.6.89": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "3859f6d5e149e64a59a1b7e4861f54ad3fa1e2a6e5ca94b529ce7945ec5c1cc5",
     "sha1": "d848b5770a8eae19d63f99e21eca40290f22d569"
   },
   "OP-NORD-CE-5_android14-6.1.134": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "fff23c6968c05377b668c7d67b091ef9b6027b4495bba40f67a58f615d861adf",
     "sha1": "ab484b6620830d7ff55ed1a0ad08499f1b57a305"
   },
   "OP-NORD-CE-5_android14-6.1.157": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "5d1325711de86c5d63ff69cbf12ea51a95ec9aba07a8f13689eb7c80715a3fda",
     "sha1": "1b802cdd37ff1db6886eb90a23806835c2f9f332"
   },
   "OP-NORD-CE-5_android14-6.1.172": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "04a802bcab2c2f70d628dbb2a9222c9511c231de6df2358241cd7eda552e707c",
     "sha1": "c903426de314eca4a5f74bfe332605e438e3900f"
   },
   "OP-NORD-CE4-LITE_android14-6.1.118": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "0c4698f13b5bc806414dd9b02be471004250e6d535eb6ed31a4716e3f33d2cac",
     "sha1": "39ddc3216431f5daf6ddc1e4cb8b122e509c8958"
   },
   "OP-NORD-CE4-LITE_android14-6.1.141": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "f9eeac14ec7c619e44266a5ad42d4246a5507d9f0c3165f789e7ff5ae29951d9",
     "sha1": "fd48f32f3e5b6300d7369d291b72b336f79a29e6"
   },
   "OP-NORD-CE6-LITE_android14-6.1.134": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "52c514009f7f75df6c37f79ebc5a30a43e9891431683761bf8a7cbed9e3b4d5c",
     "sha1": "2e1512d83fabde43cd5b0e6fa96ab78bf7f7aba9"
   },
   "OP-NORD-CE6_android14-6.1.141": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "c85d566ba880a65cbd8991fb69526acdd293c6f317f9617e1ed738e45212425d",
     "sha1": "50f4372a1562bdb56239377e33141e4e6c329708"
   },
   "OP-NORD-CE6_android14-6.1.157": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "4446cd8dc14d5214c1799ca7b651e064bd25d8fef7b8138dbcc6b8733adbf954",
     "sha1": "b76f9519b26b1e28dd096cae2e36d620e87f9536"
   },
   "OP-OPEN_android13-5.15.167": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "e45a88e689de5068d1ea2b040115cee64c7df5f1a2dd09948af7bf134e232e36",
     "sha1": "fd6b0359778ad5e1db67e9da9287875932d74a0e"
   },
   "OP-OPEN_android13-5.15.180": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "38ca0c681f5878dab1e44f9065452428908d60e55779c08588410cd64dbe3644",
     "sha1": "4c9dd64dee3c84772575c7f549f4d2e18516cc2e"
   },
   "OP-OPEN_android13-5.15.197": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "0359df8430dcdd98c780d8b3fd91973aae82c355ec15d35aa8f0d5949fcae3bb",
     "sha1": "a534719a157afc38288ab89a1b92dadd5ce8a51b"
   },
   "OP-PAD-2-MT6991_android15-6.6.89": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "da047c78c86ce69708c9ef8202a37569a4e11a5b2810c442b3b7f68769d937b6",
     "sha1": "82e599d3930398b40e328d57e291a04f9063e67f"
   },
   "OP-PAD-2-PRO_android15-6.6.118": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "605625d7d44ad6497faa2aebdef17b14fbf8a4ec07044462cd6f08edf54cf609",
     "sha1": "0bef84c310dd5df2ebf0f0118bb878cdc8286879"
   },
   "OP-PAD-2-PRO_android15-6.6.89": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "f18f89f2d136c00eb56e0b0f3484d7a5123f35b063db1fe668be082d4d79bcac",
     "sha1": "69620b3ad801777cbab777c36bfddcc02a855cf7"
   },
   "OP-PAD-2-SM8650_android14-6.1.118": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "889285789e495d28cd8317c617f2ecfce18828f812b8771761a90b06f8e38c7a",
     "sha1": "854679dd1a272490ea4f39db80e3643e8239e9a9"
   },
   "OP-PAD-2-SM8650_android14-6.1.141": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "6b152a8c768582be35f7004ada1f8a8de34e86e88715a9a619d0d1fa14b024b1",
     "sha1": "3e28709eba1b77ed1864f25eb8263c1923a5b9db"
   },
   "OP-PAD-2-SM8650_android14-6.1.157": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "69093e69b57b0fab7c566fca57b3fcc6f19289d6f2896774f9ade511aaaef908",
     "sha1": "8d3577cb7af8cf691fc9cad413a07f864bc7828f"
   },
   "OP-PAD-3-MT6897_android14-6.1.134": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "943122714e7d6a0ff3cf0c7e7d64ed073afbb94818fe1b59b0dd6ea64c21ecce",
     "sha1": "514bd629ea0594e25b87f9db4108653067f6dbc8"
   },
   "OP-PAD-3-MT6897_android14-6.1.172": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "a6b72d971adec156b7a2c24a2798516059f9b5c4868e3b73bb3420b4540bc8e5",
     "sha1": "c51fc0511da212d1904f3bdd936bd841f02e91c9"
   },
   "OP-PAD-3-PRO_android16-6.12.58": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "fe495344fe04e0721c5289ea55e6dc5d48d4f746979e4c5bee368d892befedff",
     "sha1": "92cd89ad23ba95c8b953faca27b65b38e34447b3"
   },
   "OP-PAD-3-SM8750_android15-6.6.118": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "b86d4851f636cea49c7ad14d6eab81756c417cdeff765d3abc8e841df981d2d7",
     "sha1": "2fe78b6f1c6f043e27198d9124e2142e00e7af60"
   },
   "OP-PAD-3-SM8750_android15-6.6.89": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "d82382ea97cc09112ac355a73c8502244ff905c1cdaec5287085b709f0cd18b2",
     "sha1": "4b8f63f6899ecc5d1f4ab85178c6a7eac3bbeffd"
   },
   "OP-PAD-4_android16-6.12.58": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "a08b125072ed47177e3ffe5610c540660d71f5949c2037d64c8ba96bf3de0d18",
     "sha1": "0e49d64b1e7eb6558119617441c206cd2d3b263c"
   },
   "OP-PAD-GO-2_android14-6.1.134": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "b3f433ff312c78f0f990ef26639296335ab78f681bf50afb8ca16928ef7b1ebc",
     "sha1": "77b3142c99acdc14abcd01cf196db72ec638b365"
   },
   "OP-PAD-GO-2_android14-6.1.157": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "4e5b66b1761f4f2473b5fc39138de0f4c97d9ac8af284db32f409cb2c5212484",
     "sha1": "6c125de3b18464ff7f8702be9c686bf2f46b56ac"
   },
   "OP-PAD-GO-2_android14-6.1.172": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "9d5d0013c43a5129f2d329034cbdc83f3761be7755ee608c9916ec3f028ac419",
     "sha1": "cc96c619f16eb049b3bc5fac02998f6a00e01566"
   },
   "OP-PAD-LITE_android16-6.12.58": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "fa9ea982121efbfbe58b4dcfe04fd29d98603be0957183944dac92a4b87fa5d9",
     "sha1": "cbb4a1082d9e1d726845279f6404042ee21e213d"
   },
   "OP-PAD-MT6983_android12-5.10.236": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "4ddd8ed7b66a882d50175aec9c69e0c9cd2bbe8a93cec36306d0a9d7ba0cf67d",
     "sha1": "c053df1bf097e43d9ee583970c693411d8abc3ad"
   },
   "OP-PAD-PRO_android14-6.1.118": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "83579e9e7b1a2f8699d5aa4d8df35b0232c9a5a20f8f56cc4868204b2352d6b0",
     "sha1": "0728a5ecfcf10ce550db7ff7ae23b049c2a962f7"
   },
   "OP-PAD-PRO_android14-6.1.141": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "01cdce2c0daadd2b68b43405eb4f6f5b853cf88d6c8dc5f5b7f394d6f221d5e2",
     "sha1": "e8871f44ae5fe87f87da18f6831a2e7bd9ad9ec3"
   },
   "OP-PAD-PRO_android14-6.1.157": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "d6c6dabea163f654be3f0ac4dda4a4dd3be65a5faae0084f736fd2b66aebd3b9",
     "sha1": "e16783b1bad9aab20b13bece0c23f5a16d8a62d4"
   },
   "OP-SNAPDRAGON_android16-6.12.69": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "7bfef1a79587fb3ef7653dbbec72f653ca3ac66c88f956f756fccc6fc79156c3",
     "sha1": "9ce8d25282866a42857f6e4e574e2e5d32c2a9aa"
   },
   "OP-SNAPDRAGON_android16-6.12.81": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "f251da9b8bcfd68b0d62be21466ecbf085ad451096729f9aa51c90258b18ed69",
     "sha1": "b2b1593f24c1be50bc2bcd285f181f8ce7a5360f"
   },
   "OP-SNAPDRAGON_android16-6.12.92": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "83f2a5e51929ede23d4f1ad5e6746d501547d9b80b5cc87023740ca572448ace",
     "sha1": "0ace62b281564fce172b14f71110b503748114d1"
   },
   "OP-TURBO-6V_android14-6.1.118": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "b89f8d2b3c27f3084b254daf2a21a8612127d1f91af9660b7f1657d732f0a3e3",
     "sha1": "6a889f5a8b7f3a99e7d3f00194bc0e73e09c90a8"
   },
   "OP-TURBO-6V_android14-6.1.141": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "a3a688270d661690bfc3bb21be35ae2efd50f57542e7ec0c1d62f9bc42ed6823",
     "sha1": "f193ccf7b134fe44f5e12ac47483548decda0284"
   },
   "OP-TURBO-6V_android14-6.1.157": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "e302b1202f04445174fce04e586c4e6dbcb7fe2c2b8ac31d979d0504be05da3c",
     "sha1": "40796730e61bbf17067882454db77ce012a366bd"
   },
   "OP-TURBO-6X_android14-6.1.134": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "659a9e76e92d1adce070c73bf5b060f7c64dae02e47dc6409ea63a8395c86266",
     "sha1": "a60eca233401fc6a21234f52f46204b22207e904"
   },
   "OP-TURBO-6X_android14-6.1.157": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "3733f727fb65c3357ecd3805579b48805521f511284643cbcc7e5d23693e4de6",
     "sha1": "230acbd49026e1deb045ebe56847ad921a599c95"
   },
   "OP-TURBO-6_android15-6.6.118": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "ffb72088944c5e5092675e507242c861362cb535b682d48161e8edc007eb2e92",
     "sha1": "4693590d0ac9fceb1ee7990a12addd4d0a17a8af"
   },
   "OP-TURBO-6_android15-6.6.89": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "9554b19e754f04d1d95906c9f43b876676e4699a35f80fd4ab288cf4241946a7",
     "sha1": "b58c5ee36d862b37ca0a8c4ae7e06631ed08b183"
   },
   "OP10pro_android12-5.10.236": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "2a3abbfab5380e9cd3b891efec1215ee4ffcc54a1327385963e5950e7bae369e",
     "sha1": "4bff707e231a17729a24d3dcab9db3d8796a7718"
   },
   "OP11_android13-5.15.167": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "8604540a34d61d4b4fc73fae5c87f37c35199702d68f8202a36af7df541803b9",
     "sha1": "c4056e92076bcd8bf256c56585fcb34f2d3bbe42"
   },
   "OP11_android13-5.15.180": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "db2988df67092e4feb4deeb7687ec02d144a17d8e38f6cf6b0e72c7a74888c29",
     "sha1": "8978987725e677f2443e49395c7fb52cc0468568"
   },
   "OP11_android13-5.15.197": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "6b635942fd10a901af9f184ae656e63a45a85c1144540142524a2a6ef97651b1",
     "sha1": "0c8f7cc02a97bba289ebc8adc55bea83c8e6a447"
   },
   "OP11r_android12-5.10.236": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "fa632ebcfd2fa33fcb0e00f695fef4bb53b8ac73b1ea9fa3bcadce622040c116",
     "sha1": "34eb7d5f28d52a2648770934154406ddc9799f76"
   },
   "OP11r_android12-5.10.246": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "f8ec45ecb67874cc90a298346b9afd66354600a50666e3ecc5e6c94fd5eba5a4",
     "sha1": "9f9b8996742b213d6376ef9a723d4a8e114b7326"
   },
   "OP12_android14-6.1.118": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "e91d9c40784cbc06b619953318c727d5e25a59e4acda02f1e2e8df099edcf4f8",
     "sha1": "58953b91ef6a84667712c9cf72e10b49a68b9917"
   },
   "OP12_android14-6.1.141": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "3d610f9b104c6806dca768f13f6ba38dbe62504702575d0adfd4e3b685b01cd2",
     "sha1": "428738020c2db213d0b81da576a2eedc6334e0c0"
   },
   "OP12_android14-6.1.157": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "2c74b76f57a7c7eac72b2389c88c4e801c90238e48c67488542a5a80cba2a05b",
     "sha1": "32509823fa692f7ec7331a6ec34cbd5499eb25b2"
   },
   "OP12r_android13-5.15.167": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "5e294874fcd4843a116fa7350c23b71e9630a06e355139296a665a467252f153",
     "sha1": "086bc0edcc8055ddd58550c10fcf99a4111d9f61"
   },
   "OP12r_android13-5.15.197": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "7025f67907c03032b73d7c2ed5d1a248c550366f40d845b37dc257cf28139ce7",
     "sha1": "8660deeac1a15e334e7fc49c2056c804a7e31259"
   },
   "OP13S_android15-6.6.118": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "e6b598fb7db31774b9864802c16b388a2ee6f078fde9d34ceb0d864ec8892476",
     "sha1": "6defa09b5c77f2cbc7147ff02e482752771f5f60"
   },
   "OP13S_android15-6.6.89": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "a6122c5224b8da6000126316d8a7a4df159f7948338494ced28e27af56160e25",
     "sha1": "d3076defe5c673e34aa1109557aef308fefe64d6"
   },
   "OP13T_android15-6.6.118": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "4edecf2ce5dc05df558ba1ad90f5e969601301d8e0b7288df173715e9a52f636",
     "sha1": "81da0693e68e489a648f4fe1c4302d7298f1d26e"
   },
   "OP13T_android15-6.6.89": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "f02dae6f6a7e235c152dfa089d62491beca9f586621ae6c139bce1b092ac0128",
     "sha1": "1a1c72d52809f7f93c5dd9e7d31764dc51553a4c"
   },
   "OP13_android15-6.6.118": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "0d1e5d5c365615eedef8fc20063405beb786156cfe795f141b86ee56176de8f8",
     "sha1": "258e50f387246dced7ab964b29635b2509268247"
   },
   "OP13_android15-6.6.89": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "9590dc9aa75caa19cec87319fbb1e78f31838b96ee5f4eeab661648facd1d89d",
     "sha1": "198e65669a226513ba5612d66522cbd934d10126"
   },
   "OP13r_android14-6.1.118": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "605c48fad2acec4aefd3a13cdc969dc8c198925c20ddb1387a0c1e9959e9bc7d",
     "sha1": "9bfb79ddd53dee08197c13be735009307b2a161c"
   },
   "OP13r_android14-6.1.141": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "49b5205ce870962b34a8dfd4efdebf406801ed000be73a71746326f52197a6e9",
     "sha1": "04f35a0a19fcf55edbca7f44a65d2b17ebed3c7b"
   },
   "OP13r_android14-6.1.157": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "833142616334a5de0089c7e3e00c61be5204f62452ccf02f84f5db9587d272da",
     "sha1": "af8f49044945a709026257cc6455512b3d8c6eed"
   },
   "OP15T_android16-6.12.38": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "45e0c17a9840da0d6653340b5a50066ded2bf8fa877e2561afa5416fc12dee54",
     "sha1": "093d4c3c98daa949c18864879434206cab87f37f"
   },
   "OP15_android16-6.12.23": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "b1f770c6ff657db05c460e825ca543206532ac5933d83b65c8ee152365c4d271",
     "sha1": "d9f8ce8c260077f57b5f5a1bce194203d21a217e"
   },
   "OP15_android16-6.12.58": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "a8b002b89114b86f36c60962ae8c453b0702e5f7f438ff81fe581e06f2290c56",
     "sha1": "f4852014bd3e332a4feaccfa35da5b796f874ad1"
   },
   "OP15r_android16-6.12.38": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "963a3521693769b2f27407ef7dc5892f9a8ff12ea02d1bf269442aff2a98d4d3",
     "sha1": "d8401640032ed8d908b7ed16817afafe3dbf3b9e"
   },
   "OP15r_android16-6.12.58": {
+    "repo": "OnePlus-KsuNext_NMS",
     "tag": "nm1.36.19-r1",
     "sha256": "796098858e64df36cf096558093779644333aec0af8719f00c9047671be146ec",
     "sha1": "9e490e976422aca79c7498dd679ce988f763ec18"
