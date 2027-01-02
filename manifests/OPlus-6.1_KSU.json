@@ -1,11 +1,11 @@
 {
   "kernel": {
     "name": "OPlus-6.1 KSU",
-    "version": "nm1.36.19-all-r1 (KSU 32790)",
-    "link": "https://github.com/Bouteillepleine/OPlus-Kernels_SUSFS_NMS/releases/download/nm1.36.19-all-r1/AK3_OPlus-6.1_KSU_32790.zip",
+    "version": "nm1.36.19-all-r2 (KSU 32790)",
+    "link": "https://github.com/Bouteillepleine/OPlus-Kernels_SUSFS_NMS/releases/download/nm1.36.19-all-r2/AK3_OPlus-6.1_KSU_32790.zip",
     "changelog_url": "https://raw.githubusercontent.com/eddie-LA/op-nms-kernel-manifests/main/changelogs/OPlus-Kernels_SUSFS_NMS.md",
-    "date": "2026-12-31",
-    "sha1": "1d78d92d3a4a97ca5ff9eb2c0295fb797379dc0c"
+    "date": "2027-01-02",
+    "sha1": "6513903921d3535ea0054e09a9e62cc3c5cb0026"
   },
   "support": {
     "link": "https://github.com/Bouteillepleine/OPlus-Kernels_SUSFS_NMS/issues"

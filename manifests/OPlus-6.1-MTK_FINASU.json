@@ -1,11 +1,11 @@
 {
   "kernel": {
     "name": "OPlus-6.1-MTK FINASU",
-    "version": "nm1.36.19-all-r1 (FINASU 33493)",
-    "link": "https://github.com/Bouteillepleine/OPlus-Kernels_SUSFS_NMS/releases/download/nm1.36.19-all-r1/AK3_OPlus-6.1-MTK_FINASU_33493.zip",
+    "version": "nm1.36.19-all-r2 (FINASU 33499)",
+    "link": "https://github.com/Bouteillepleine/OPlus-Kernels_SUSFS_NMS/releases/download/nm1.36.19-all-r2/AK3_OPlus-6.1-MTK_FINASU_33499.zip",
     "changelog_url": "https://raw.githubusercontent.com/eddie-LA/op-nms-kernel-manifests/main/changelogs/OPlus-Kernels_SUSFS_NMS.md",
-    "date": "2026-12-31",
-    "sha1": "c53ca66aba03312bbfc67fc5dbe07b69203ae84e"
+    "date": "2027-01-02",
+    "sha1": "aa93bbe67483670af09d9a848be923e38fcdd594"
   },
   "support": {
     "link": "https://github.com/Bouteillepleine/OPlus-Kernels_SUSFS_NMS/issues"

@@ -1,11 +1,11 @@
 {
   "kernel": {
     "name": "OPlus-6.18 BAKASU",
-    "version": "nm1.36.19-all-r1 (BAKASU 35365)",
-    "link": "https://github.com/Bouteillepleine/OPlus-Kernels_SUSFS_NMS/releases/download/nm1.36.19-all-r1/AK3_OPlus-6.18_BAKASU_35365.zip",
+    "version": "nm1.36.19-all-r2 (BAKASU 35366)",
+    "link": "https://github.com/Bouteillepleine/OPlus-Kernels_SUSFS_NMS/releases/download/nm1.36.19-all-r2/AK3_OPlus-6.18_BAKASU_35366.zip",
     "changelog_url": "https://raw.githubusercontent.com/eddie-LA/op-nms-kernel-manifests/main/changelogs/OPlus-Kernels_SUSFS_NMS.md",
-    "date": "2026-12-31",
-    "sha1": "cd7dac995752f63b3ab110ed805f735d10fbde03"
+    "date": "2027-01-02",
+    "sha1": "a4d8abf430960107a2a9cc200681207b1efbde64"
   },
   "support": {
     "link": "https://github.com/Bouteillepleine/OPlus-Kernels_SUSFS_NMS/issues"

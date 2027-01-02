@@ -1,11 +1,11 @@
 {
   "kernel": {
     "name": "OPlus-6.12-GEN5 FINASU",
-    "version": "nm1.36.19-all-r1 (FINASU 33493)",
-    "link": "https://github.com/Bouteillepleine/OPlus-Kernels_SUSFS_NMS/releases/download/nm1.36.19-all-r1/AK3_OPlus-6.12-GEN5_FINASU_33493.zip",
+    "version": "nm1.36.19-all-r2 (FINASU 33499)",
+    "link": "https://github.com/Bouteillepleine/OPlus-Kernels_SUSFS_NMS/releases/download/nm1.36.19-all-r2/AK3_OPlus-6.12-GEN5_FINASU_33499.zip",
     "changelog_url": "https://raw.githubusercontent.com/eddie-LA/op-nms-kernel-manifests/main/changelogs/OPlus-Kernels_SUSFS_NMS.md",
-    "date": "2026-12-31",
-    "sha1": "855c8fb7e5059cc22555fae8e83ac7b00711e1f3"
+    "date": "2027-01-02",
+    "sha1": "c765b1f3416483f6a05e16c26bacd889b59cf76a"
   },
   "support": {
     "link": "https://github.com/Bouteillepleine/OPlus-Kernels_SUSFS_NMS/issues"
